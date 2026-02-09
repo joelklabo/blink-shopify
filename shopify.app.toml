@@ -1,0 +1,13 @@
+name = "Blink Bitcoin Payments"
+client_id = "CLIENT_ID"
+application_url = "APP_URL"
+embedded = true
+
+[access_scopes]
+scopes = "read_orders,write_orders,read_customers"
+
+[auth]
+redirect_urls = ["APP_URL/auth/callback"]
+
+[webhooks]
+api_version = "2025-07"

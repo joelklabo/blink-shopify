@@ -1,0 +1,19 @@
+{
+  "name": "blink-shopify",
+  "version": "1.0.0",
+  "description": "Shopify plugin for accepting Bitcoin and Lightning payments via Blink",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test server/*.test.js"
+  },
+  "keywords": ["shopify", "bitcoin", "lightning", "blink", "payments"],
+  "author": "Joel Klabo <joelklabo@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "express": "^4.21.0"
+  }
+}
